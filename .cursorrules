@@ -1,0 +1,12 @@
+# Context
+
+This repository is the Admin Portal for the Survey System.
+Stack: React (Vite), Tailwind CSS, Axios.
+
+# Rules
+
+- Use Functional Components and Hooks.
+- Use Tailwind CSS for styling (keep it clean and modern).
+- Use `recharts` for visualizing survey results.
+- Fetch data from the API (assume API URL is in `.env`).
+- Navigation: Use `react-router-dom` if multi-page needed.
