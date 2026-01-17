@@ -6,10 +6,8 @@ export default function Layout({ children }) {
   const location = useLocation();
 
   const navItems = [
-    { path: '/', label: 'Dashboard', icon: Home },
-    { path: '/surveys', label: 'Surveys', icon: ClipboardList },
-    { path: '/analytics', label: 'Analytics', icon: BarChart3 },
-    { path: '/settings', label: 'Settings', icon: Settings },
+  //  { path: '/', label: 'Dashboard', icon: Home },
+
   ];
 
   const isActive = (path) => {
@@ -33,38 +31,8 @@ export default function Layout({ children }) {
                 </span>
               </Link>
             </div>
-
-            {/* Navigation Links */}
             <div className="hidden sm:flex sm:items-center sm:space-x-1">
-              {navItems.map((item) => {
-                const Icon = item.icon;
-                const active = isActive(item.path);
-                return (
-                  <Link
-                    key={item.path}
-                    to={item.path}
-                    className={`flex items-center space-x-2 px-4 py-2 rounded-lg text-sm font-medium transition-colors duration-200 ${
-                      active
-                        ? 'bg-blue-50 text-blue-700'
-                        : 'text-gray-600 hover:bg-gray-50 hover:text-gray-900'
-                    }`}
-                  >
-                    <Icon className="w-5 h-5" />
-                    <span>{item.label}</span>
-                  </Link>
-                );
-              })}
-            </div>
 
-            {/* Create Button */}
-            <div className="flex items-center">
-              <Link
-                to="/create"
-                className="flex items-center space-x-2 px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors duration-200 font-medium"
-              >
-                <Plus className="w-5 h-5" />
-                <span className="hidden sm:inline">Create Survey</span>
-              </Link>
             </div>
           </div>
         </div>
