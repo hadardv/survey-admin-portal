@@ -4,12 +4,10 @@ A modern, responsive admin portal for managing surveys built with React, Vite, a
 
 ## Features
 
-- 🎨 Modern UI with Tailwind CSS
-- ⚡ Fast development with Vite
-- 📊 Data visualization with Recharts
-- 🎯 Icons with Lucide React
-- 🔄 API integration with Axios
-- 🛣️ Client-side routing with React Router
+- Modern UI with Tailwind CSS
+- Data visualization with Recharts
+- API integration with Axios
+- Client-side routing with React Router
 
 ## Tech Stack
 
